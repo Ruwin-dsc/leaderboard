@@ -9,7 +9,7 @@ module.exports = {
 
       const sendPrefixEmbed = () => {
         const embed = new Discord.EmbedBuilder()
-          .setAuthor({ name: message.author.username, iconURL: message.author.displayAvatarURL({ dynamic: true }), url: 'https://discord.gg/uhq' })
+          .setAuthor({ name: message.author.username, iconURL: message.author.displayAvatarURL({ dynamic: true }), url: 'https://discord.gg/Ns26dEmC2Y' })
           .setTitle('`🪄` ▸ Prefix')
           .setDescription(`> *The bot prefix is \`${config.prefix}\`.*`)
           .setFooter({ text: message.guild.name, iconURL: message.guild.iconURL({ dynamic: true }) })
